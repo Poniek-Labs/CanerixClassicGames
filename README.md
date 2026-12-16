@@ -49,7 +49,7 @@ CanerixClassicGames/
 ---
 
 ## Installation & Requirements
-#### Note: CanerixClassicGames allready comes installed on all desktop versions of Poniek Labs Canerix Linux
+#### Note: CanerixClassicGames already comes installed on all desktop versions of Poniek Labs Canerix Linux
 Requires **Python 3.8+** and `tkinter` on Linux.
 
 On Debian/Ubuntu-based distributions, install `python3-tk`:
