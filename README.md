@@ -1,10 +1,10 @@
 # CanerixClassicGames
 
-A modular collection of classic arcade games built for Linux in Python, featuring both **Terminal (`curses`)** and **GUI (`tkinter`)** versions styled with a classic Windows 95 color palette.
+A modular collection of classic arcade games built for Linux in Python, featuring both **Terminal (`curses`)** and **GUI (`tkinter`)** versions styled with a classic color palette.
 
 ---
 
-## 🎮 Included Games
+## Included Games
 
 | Game | Folder | Modes | Description |
 | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ A modular collection of classic arcade games built for Linux in Python, featurin
 
 ---
 
-## ✨ Features
+## Features
 
 - **Dual Interface:** Every game can be played in a desktop window (`tkinter`) or directly inside a Linux terminal (`curses`).
 - **Central Launchers:** Launch any game from `main_gui.py` or `main_cli.py`, or run individual game modules standalone.
@@ -25,7 +25,7 @@ A modular collection of classic arcade games built for Linux in Python, featurin
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 CanerixClassicGames/
@@ -54,7 +54,7 @@ CanerixClassicGames/
 
 ---
 
-## 🚀 Installation & Requirements
+## Installation & Requirements
 
 Requires **Python 3.8+** on Linux.
 
